@@ -1,0 +1,10 @@
+x=float(input("Enter the First Number: "))
+y=float(input("Enter the Second Number: "))
+Add=x+y
+Subtract=x-y
+Multiply=x*y
+Divide=x/y
+print ("Addition=", Add)
+print ("Subtraction=", Subtract)
+print ("Multiplication=", Multiply)
+print ("Division=", Divide)
